@@ -1,0 +1,18 @@
+list = ["Mango", "Banana", "Grapes"]
+print(list)
+list.append("Chocolate")
+print(list)
+list.insert(0, "Kiwi")
+print(list)
+list.pop(3)
+print(list)
+list.remove("Mango")
+print(list)
+list.sort()
+print(list)
+list.reverse()
+print(list)
+list[2] = "Papaya"
+print(list[2])
+print(list)
+print(type(list))

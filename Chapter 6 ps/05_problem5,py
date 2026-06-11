@@ -1,0 +1,7 @@
+#Write a program which finds out whether a given name is present in a list or not.
+list_1 = ["Jarvis", "Vignesh", "Siddharth", "Kishor"]
+name = input("Enter your name: ")
+if (name in list_1):
+    print("Your name is already in the list!")
+else:
+    print("Your name is not in the list!")
