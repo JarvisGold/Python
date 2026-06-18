@@ -6,5 +6,5 @@ elif(a>45 and a < 100 ):
 elif(a<0 or a>100):
     print("Age Cannot Be Negative!")
 elif(a==0):
-    print("You Entered 0 which is Invalid!")
+    print("You Entered 0 which is an Invalid Age!")
 print("Here Ends The Program!")
